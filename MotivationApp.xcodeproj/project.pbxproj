@@ -6,14 +6,65 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F719BB8E2E7AF598008C26D7 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F719BB8D2E7AF598008C26D7 /* WidgetKit.framework */; };
+		F719BB902E7AF598008C26D7 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F719BB8F2E7AF598008C26D7 /* SwiftUI.framework */; };
+		F719BBA12E7AF599008C26D7 /* MotivationWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F719BB8B2E7AF598008C26D7 /* MotivationWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F719BB9F2E7AF599008C26D7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F719BB642E7AF4AB008C26D7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F719BB8A2E7AF598008C26D7;
+			remoteInfo = MotivationWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F719BBA62E7AF599008C26D7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F719BBA12E7AF599008C26D7 /* MotivationWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		F719BB6C2E7AF4AB008C26D7 /* MotivationApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MotivationApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F719BB8B2E7AF598008C26D7 /* MotivationWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MotivationWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F719BB8D2E7AF598008C26D7 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		F719BB8F2E7AF598008C26D7 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F719BBA22E7AF599008C26D7 /* Exceptions for "MotivationWidget" folder in "MotivationWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F719BB8A2E7AF598008C26D7 /* MotivationWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F719BB6E2E7AF4AB008C26D7 /* MotivationApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MotivationApp;
+			sourceTree = "<group>";
+		};
+		F719BB912E7AF598008C26D7 /* MotivationWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F719BBA22E7AF599008C26D7 /* Exceptions for "MotivationWidget" folder in "MotivationWidgetExtension" target */,
+			);
+			path = MotivationWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +77,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F719BB882E7AF598008C26D7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F719BB902E7AF598008C26D7 /* SwiftUI.framework in Frameworks */,
+				F719BB8E2E7AF598008C26D7 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,16 +93,29 @@
 			isa = PBXGroup;
 			children = (
 				F719BB6E2E7AF4AB008C26D7 /* MotivationApp */,
+				F719BB912E7AF598008C26D7 /* MotivationWidget */,
+				F719BB8C2E7AF598008C26D7 /* Frameworks */,
 				F719BB6D2E7AF4AB008C26D7 /* Products */,
 			);
 			sourceTree = "<group>";
+			usesTabs = 1;
 		};
 		F719BB6D2E7AF4AB008C26D7 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				F719BB6C2E7AF4AB008C26D7 /* MotivationApp.app */,
+				F719BB8B2E7AF598008C26D7 /* MotivationWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F719BB8C2E7AF598008C26D7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F719BB8D2E7AF598008C26D7 /* WidgetKit.framework */,
+				F719BB8F2E7AF598008C26D7 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,10 +128,12 @@
 				F719BB682E7AF4AB008C26D7 /* Sources */,
 				F719BB692E7AF4AB008C26D7 /* Frameworks */,
 				F719BB6A2E7AF4AB008C26D7 /* Resources */,
+				F719BBA62E7AF599008C26D7 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				F719BBA02E7AF599008C26D7 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				F719BB6E2E7AF4AB008C26D7 /* MotivationApp */,
@@ -69,6 +144,28 @@
 			productName = MotivationApp;
 			productReference = F719BB6C2E7AF4AB008C26D7 /* MotivationApp.app */;
 			productType = "com.apple.product-type.application";
+		};
+		F719BB8A2E7AF598008C26D7 /* MotivationWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F719BBA32E7AF599008C26D7 /* Build configuration list for PBXNativeTarget "MotivationWidgetExtension" */;
+			buildPhases = (
+				F719BB872E7AF598008C26D7 /* Sources */,
+				F719BB882E7AF598008C26D7 /* Frameworks */,
+				F719BB892E7AF598008C26D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F719BB912E7AF598008C26D7 /* MotivationWidget */,
+			);
+			name = MotivationWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = MotivationWidgetExtension;
+			productReference = F719BB8B2E7AF598008C26D7 /* MotivationWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +178,9 @@
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					F719BB6B2E7AF4AB008C26D7 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					F719BB8A2E7AF598008C26D7 = {
 						CreatedOnToolsVersion = 26.0;
 					};
 				};
@@ -100,12 +200,20 @@
 			projectRoot = "";
 			targets = (
 				F719BB6B2E7AF4AB008C26D7 /* MotivationApp */,
+				F719BB8A2E7AF598008C26D7 /* MotivationWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		F719BB6A2E7AF4AB008C26D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F719BB892E7AF598008C26D7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +230,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F719BB872E7AF598008C26D7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F719BBA02E7AF599008C26D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F719BB8A2E7AF598008C26D7 /* MotivationWidgetExtension */;
+			targetProxy = F719BB9F2E7AF599008C26D7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		F719BB752E7AF4AC008C26D7 /* Debug */ = {
@@ -249,15 +372,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 94K6266JQ5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Daily Motivator";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -280,15 +408,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 94K6266JQ5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Daily Motivator";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -299,6 +432,68 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F719BBA42E7AF599008C26D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 94K6266JQ5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MotivationWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MotivationWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Genit.MotivationApp.MotivationWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F719BBA52E7AF599008C26D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 94K6266JQ5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MotivationWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MotivationWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Genit.MotivationApp.MotivationWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -323,6 +518,15 @@
 			buildConfigurations = (
 				F719BB782E7AF4AC008C26D7 /* Debug */,
 				F719BB792E7AF4AC008C26D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F719BBA32E7AF599008C26D7 /* Build configuration list for PBXNativeTarget "MotivationWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F719BBA42E7AF599008C26D7 /* Debug */,
+				F719BBA52E7AF599008C26D7 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

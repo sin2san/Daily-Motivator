@@ -8,17 +8,25 @@
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+	@StateObject var manager = QuotesManager()
+	@State private var currentQuote: String = ""
 
-#Preview {
-    ContentView()
+	var body: some View {
+		NavigationView {
+			VStack(spacing: 20) {
+				Text(currentQuote)
+					.font(.title2)
+					.multilineTextAlignment(.center)
+					.padding()
+
+				Button("Next Quote") {
+					currentQuote = manager.nextQuote()
+				}
+				.buttonStyle(.borderedProminent)
+			}
+			.padding()
+			.navigationTitle("Motivator")
+			.onAppear { currentQuote = manager.nextQuote() }
+		}
+	}
 }
